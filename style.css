@@ -1,0 +1,140 @@
+body{
+    margin:0;
+    font-family:system-ui;
+    background:#06080d;
+    color:white;
+    overflow:hidden;
+    }
+    
+    #particles{
+    position:fixed;
+    width:100%;
+    height:100%;
+    z-index:-1;
+    }
+    
+    .app{
+    display:flex;
+    height:100vh;
+    }
+    
+    /* Sidebar */
+    
+    .sidebar{
+    width:230px;
+    background:rgba(20,25,35,.6);
+    backdrop-filter:blur(20px);
+    padding:20px;
+    display:flex;
+    flex-direction:column;
+    gap:12px;
+    }
+    
+    .sidebar h1{
+    margin-bottom:20px;
+    }
+    
+    .sidebar button{
+    background:none;
+    border:none;
+    color:white;
+    padding:12px;
+    border-radius:10px;
+    cursor:pointer;
+    transition:.2s;
+    }
+    
+    .sidebar button:hover{
+    background:#1a2230;
+    }
+    
+    /* Main */
+    
+    .main{
+    flex:1;
+    display:flex;
+    flex-direction:column;
+    }
+    
+    header{
+    padding:15px;
+    background:rgba(15,18,24,.7);
+    backdrop-filter:blur(10px);
+    }
+    
+    #search{
+    padding:10px;
+    width:260px;
+    border-radius:10px;
+    border:none;
+    background:#111721;
+    color:white;
+    }
+    
+    /* Grid */
+    
+    .grid{
+    padding:25px;
+    display:grid;
+    grid-template-columns:repeat(auto-fill,minmax(220px,1fr));
+    gap:20px;
+    overflow:auto;
+    }
+    
+    /* Game cards */
+    
+    .card{
+    background:#0f151f;
+    border-radius:16px;
+    overflow:hidden;
+    cursor:pointer;
+    transition:.25s;
+    }
+    
+    .card:hover{
+    transform:translateY(-6px);
+    }
+    
+    .card img{
+    width:100%;
+    height:140px;
+    object-fit:cover;
+    }
+    
+    .card p{
+    text-align:center;
+    padding:10px;
+    }
+    
+    /* Player */
+    
+    #player{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:black;
+    display:flex;
+    flex-direction:column;
+    }
+    
+    .hidden{
+    display:none;
+    }
+    
+    #gameFrame{
+    flex:1;
+    border:none;
+    }
+    
+    .close{
+    position:absolute;
+    top:15px;
+    right:20px;
+    font-size:22px;
+    background:none;
+    border:none;
+    color:white;
+    cursor:pointer;
+    }

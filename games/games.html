@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Game</title>
+
+<style>
+body{
+    margin:0;
+    background:black;
+}
+
+iframe{
+    width:100vw;
+    height:100vh;
+    border:none;
+}
+</style>
+</head>
+
+<body>
+
+<iframe id="gameFrame"></iframe>
+
+<script>
+const params = new URLSearchParams(window.location.search);
+const game = params.get("g");
+
+const games = {
+    "1v1lol": "https://example.com/game1",
+    "slope": "https://example.com/game2",
+    "retro-bowl": "https://example.com/game3"
+};
+
+document.getElementById("gameFrame").src = games[game];
+</script>
+
+</body>
+</html>

@@ -1,0 +1,20 @@
+[
+  {
+  "name":"Slope",
+  "image":"https://via.placeholder.com/300x170",
+  "url":"https://example.com/slope",
+  "category":"action"
+  },
+  {
+  "name":"1v1.LOL",
+  "image":"https://via.placeholder.com/300x170",
+  "url":"https://example.com/1v1",
+  "category":"action"
+  },
+  {
+  "name":"Basketball Stars",
+  "image":"https://via.placeholder.com/300x170",
+  "url":"https://example.com/basketball",
+  "category":"sports"
+  }
+  ]
